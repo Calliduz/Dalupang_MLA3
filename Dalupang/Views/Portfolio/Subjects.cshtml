@@ -1,0 +1,59 @@
+@model List<Dalupang.Models.SemesterRecord>
+@{
+    ViewBag.Title = "Subjects Enrolled";
+}
+
+<div class="page-header mb-4">
+    <h1>Subjects Enrolled</h1>
+    <p class="lead text-muted">Academic records showing all subjects enrolled and passed with grades.</p>
+</div>
+
+@foreach (var semester in Model)
+{
+    <div class="card mb-4">
+        <div class="card-header section-header">
+            <h5 class="card-title mb-0">
+                @semester.SemesterLabel &mdash; A.Y. @semester.AcademicYear
+            </h5>
+        </div>
+        <div class="card-body p-0">
+            <div class="table-responsive">
+                <table class="table table-striped table-hover subjects-table mb-0">
+                    <thead>
+                        <tr>
+                            <th>#</th>
+                            <th>Course Code</th>
+                            <th>Course Description</th>
+                            <th class="text-center">Units</th>
+                            <th class="text-center">Grade</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        @for (int i = 0; i < semester.Subjects.Count; i++)
+                        {
+                            var subject = semester.Subjects[i];
+                            <tr>
+                                <td>@(i + 1)</td>
+                                <td><strong>@subject.CourseCode</strong></td>
+                                <td>@subject.CourseDescription</td>
+                                <td class="text-center">@subject.Units</td>
+                                <td class="text-center">
+                                    <span class="badge rounded-pill @(subject.Grade <= 1.50 ? "bg-dark" : subject.Grade <= 2.00 ? "bg-secondary" : "bg-secondary text-light")">
+                                        @subject.Grade.ToString("F2")
+                                    </span>
+                                </td>
+                            </tr>
+                        }
+                    </tbody>
+                    <tfoot>
+                        <tr class="table-light">
+                            <td colspan="3" class="text-end"><strong>Total Units:</strong></td>
+                            <td class="text-center"><strong>@semester.Subjects.Sum(s => s.Units)</strong></td>
+                            <td></td>
+                        </tr>
+                    </tfoot>
+                </table>
+            </div>
+        </div>
+    </div>
+}
