@@ -2,122 +2,106 @@
     ViewBag.Title = "Skills";
 }
 
+<style>
+    .skill-tags {
+      display: flex;
+        flex-wrap: wrap;
+        gap: 0.5rem;
+    }
+
+.skill-tag {
+        background-color: #f0f0f0;
+        color: #333;
+        border: 1px solid #ddd;
+        border-radius: 20px;
+        padding: 0.35rem 0.9rem;
+ font-size: 0.85rem;
+      font-weight: 500;
+    }
+</style>
+
 <div class="page-header mb-4">
     <h1>Skills &amp; Talents</h1>
-    <p class="lead text-muted">A collection of skills I possess, both related and unrelated to my program.</p>
+    <p class="lead text-muted">A collection of skills and technologies I work with.</p>
 </div>
 
 <div class="row g-4 mb-4">
+    <!-- Frontend Ecosystem -->
     <div class="col-lg-6">
-        <div class="card h-100">
+<div class="card h-100">
             <div class="card-header section-header">
-                <h5 class="card-title mb-0">Technical Skills</h5>
-            </div>
-            <div class="card-body">
-                <div class="skill-item mb-3">
-                    <div class="d-flex justify-content-between mb-1">
-                        <span class="fw-semibold">C# / .NET Development</span>
-                        <span class="text-muted small">80%</span>
-                    </div>
-                    <div class="progress">
-                        <div class="progress-bar" role="progressbar" style="width: 80%;" aria-valuenow="80" aria-valuemin="0" aria-valuemax="100"></div>
-                    </div>
-                </div>
-                <div class="skill-item mb-3">
-                    <div class="d-flex justify-content-between mb-1">
-                        <span class="fw-semibold">HTML, CSS &amp; JavaScript</span>
-                        <span class="text-muted small">85%</span>
-                    </div>
-                    <div class="progress">
-                        <div class="progress-bar" role="progressbar" style="width: 85%;" aria-valuenow="85" aria-valuemin="0" aria-valuemax="100"></div>
-                    </div>
-                </div>
-                <div class="skill-item mb-3">
-                    <div class="d-flex justify-content-between mb-1">
-                        <span class="fw-semibold">SQL / Database Management</span>
-                        <span class="text-muted small">70%</span>
-                    </div>
-                    <div class="progress">
-                        <div class="progress-bar" role="progressbar" style="width: 70%;" aria-valuenow="70" aria-valuemin="0" aria-valuemax="100"></div>
-                    </div>
-                </div>
-                <div class="skill-item mb-3">
-                    <div class="d-flex justify-content-between mb-1">
-                        <span class="fw-semibold">Java Programming</span>
-                        <span class="text-muted small">65%</span>
-                    </div>
-                    <div class="progress">
-                        <div class="progress-bar" role="progressbar" style="width: 65%;" aria-valuenow="65" aria-valuemin="0" aria-valuemax="100"></div>
-                    </div>
-                </div>
-                <div class="skill-item mb-3">
-                    <div class="d-flex justify-content-between mb-1">
-                        <span class="fw-semibold">Python</span>
-                        <span class="text-muted small">60%</span>
-                    </div>
-                    <div class="progress">
-                        <div class="progress-bar" role="progressbar" style="width: 60%;" aria-valuenow="60" aria-valuemin="0" aria-valuemax="100"></div>
-                    </div>
-                </div>
-                <div class="skill-item mb-3">
-                    <div class="d-flex justify-content-between mb-1">
-                        <span class="fw-semibold">ASP.NET MVC / Web Development</span>
-                        <span class="text-muted small">75%</span>
-                    </div>
-                    <div class="progress">
-                        <div class="progress-bar" role="progressbar" style="width: 75%;" aria-valuenow="75" aria-valuemin="0" aria-valuemax="100"></div>
-                    </div>
-                </div>
-                <div class="skill-item">
-                    <div class="d-flex justify-content-between mb-1">
-                        <span class="fw-semibold">Microsoft Office Suite</span>
-                        <span class="text-muted small">90%</span>
-                    </div>
-                    <div class="progress">
-                        <div class="progress-bar" role="progressbar" style="width: 90%;" aria-valuenow="90" aria-valuemin="0" aria-valuemax="100"></div>
-                    </div>
-                </div>
-            </div>
+         <h5 class="card-title mb-0">Frontend Ecosystem</h5>
+  </div>
+    <div class="card-body">
+              <p class="text-muted small mb-3">Crafting responsive and interactive user interfaces.</p>
+       <div class="skill-tags">
+  <span class="skill-tag">React.js</span>
+                 <span class="skill-tag">TypeScript</span>
+    <span class="skill-tag">Next.js</span>
+         <span class="skill-tag">Tailwind CSS</span>
+<span class="skill-tag">HTML5/CSS3</span>
+         <span class="skill-tag">Vite</span>
+     <span class="skill-tag">Framer Motion</span>
+      </div>
+       </div>
         </div>
     </div>
 
+    <!-- Backend & Database -->
     <div class="col-lg-6">
         <div class="card h-100">
-            <div class="card-header section-header">
-                <h5 class="card-title mb-0">Other Skills &amp; Talents</h5>
+       <div class="card-header section-header">
+       <h5 class="card-title mb-0">Backend &amp; Database</h5>
+    </div>
+       <div class="card-body">
+        <p class="text-muted small mb-3">Building scalable APIs and managing data persistence.</p>
+       <div class="skill-tags">
+     <span class="skill-tag">Node.js</span>
+  <span class="skill-tag">Express.js</span>
+           <span class="skill-tag">MongoDB</span>
+       <span class="skill-tag">RESTful APIs</span>
+   <span class="skill-tag">JWT Auth</span>
+          <span class="skill-tag">Mongoose</span>
+  </div>
             </div>
-            <div class="card-body p-0">
-                <ul class="list-group list-group-flush">
-                    <li class="list-group-item py-3">
-                        <strong>Music</strong>
-                        <div class="text-muted small">Playing guitar and keyboard</div>
-                    </li>
-                    <li class="list-group-item py-3">
-                        <strong>Graphic Design</strong>
-                        <div class="text-muted small">Basic photo and video editing</div>
-                    </li>
-                    <li class="list-group-item py-3">
-                        <strong>Communication</strong>
-                        <div class="text-muted small">Public speaking and presentations</div>
-                    </li>
-                    <li class="list-group-item py-3">
-                        <strong>Leadership</strong>
-                        <div class="text-muted small">Team coordination and project management</div>
-                    </li>
-                    <li class="list-group-item py-3">
-                        <strong>Writing</strong>
-                        <div class="text-muted small">Creative and technical writing</div>
-                    </li>
-                    <li class="list-group-item py-3">
-                        <strong>Research</strong>
-                        <div class="text-muted small">Data gathering and analysis</div>
-                    </li>
-                    <li class="list-group-item py-3">
-                        <strong>Time Management</strong>
-                        <div class="text-muted small">Prioritizing tasks and meeting deadlines</div>
-                    </li>
-                </ul>
+     </div>
+ </div>
+
+    <!-- DevOps & Tools -->
+    <div class="col-lg-6">
+        <div class="card h-100">
+        <div class="card-header section-header">
+                <h5 class="card-title mb-0">DevOps &amp; Tools</h5>
             </div>
+            <div class="card-body">
+           <p class="text-muted small mb-3">Deployment, version control, and cloud services.</p>
+                <div class="skill-tags">
+          <span class="skill-tag">Git / GitHub</span>
+        <span class="skill-tag">Linux</span>
+ <span class="skill-tag">Vercel</span>
+       <span class="skill-tag">Render</span>
+ <span class="skill-tag">Cloudflare (Basic)</span>
+              </div>
+            </div>
+   </div>
+    </div>
+
+    <!-- Professional Skills -->
+    <div class="col-lg-6">
+        <div class="card h-100">
+        <div class="card-header section-header">
+       <h5 class="card-title mb-0">Professional Skills</h5>
+            </div>
+            <div class="card-body">
+           <p class="text-muted small mb-3">Soft skills that drive project success.</p>
+         <div class="skill-tags">
+             <span class="skill-tag">Problem Solving</span>
+<span class="skill-tag">System Analysis</span>
+          <span class="skill-tag">Team Collaboration</span>
+    <span class="skill-tag">Project Management</span>
+        <span class="skill-tag">Agile Basics</span>
+       </div>
+         </div>
         </div>
     </div>
 </div>
